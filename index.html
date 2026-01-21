@@ -1,0 +1,603 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskLoom — Automação com IA para Imobiliárias</title>
+  <meta name="description" content="TaskLoom: automação com IA, fluxos inteligentes e chatbots para imobiliárias. Menos tarefas manuais, mais conversões e operação previsível." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Top Glow -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="TaskLoom - Voltar ao topo">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__dot"></span>
+        </span>
+        <span class="brand__name">TaskLoom</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav__link" href="#sobre">Sobre</a>
+        <a class="nav__link" href="#servicos">Soluções</a>
+        <a class="nav__link" href="#beneficios">Benefícios</a>
+        <a class="nav__link" href="#provas">Prova Social</a>
+        <a class="nav__link" href="#processo">Como funciona</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="#processo">Ver processo</a>
+        <a class="btn btn--primary" href="#cta">Agendar</a>
+
+        <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile" id="mobileMenu" hidden>
+      <div class="mobile__panel">
+        <a class="mobile__link" href="#sobre">Sobre</a>
+        <a class="mobile__link" href="#servicos">Soluções</a>
+        <a class="mobile__link" href="#beneficios">Benefícios</a>
+        <a class="mobile__link" href="#provas">Prova Social</a>
+        <a class="mobile__link" href="#processo">Como funciona</a>
+        <a class="btn btn--primary mobile__cta" href="#cta">Agendar</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <div class="pill">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>Automação com IA aplicada ao mundo real</span>
+          </div>
+
+          <h1 class="hero__title">
+            Fluxos e chatbots que
+            <span class="accent">capturam, qualificam e convertem</span>
+            — sem travar sua operação.
+          </h1>
+
+          <p class="hero__subtitle">
+            A TaskLoom desenha e implementa automações inteligentes para imobiliárias e operações comerciais:
+            menos tarefas manuais, mais previsibilidade e velocidade no atendimento.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#cta">
+              Agendar diagnóstico <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a class="btn btn--ghost" href="#servicos">
+              Ver soluções <i class="fa-regular fa-circle-play"></i>
+            </a>
+          </div>
+
+          <div class="hero__trust">
+            <div class="trust__item">
+              <i class="fa-solid fa-bolt"></i>
+              <span>Implementação em 7–10 dias</span>
+            </div>
+            <div class="trust__item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Fluxos previsíveis, sem gambiarra</span>
+            </div>
+            <div class="trust__item">
+              <i class="fa-solid fa-diagram-project"></i>
+              <span>Integrações e padronização</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="frame">
+            <div class="frame__grid"></div>
+
+            <!-- Floating elements -->
+            <div class="float float--a"></div>
+            <div class="float float--b"></div>
+            <div class="float float--c"></div>
+
+            <!-- Glass card -->
+            <div class="glass">
+              <div class="glass__top">
+                <div class="status">
+                  <span class="status__dot"></span>
+                  <span>Fluxo ativo</span>
+                </div>
+                <div class="chip">
+                  <i class="fa-solid fa-robot"></i>
+                  <span>IA + Automação</span>
+                </div>
+              </div>
+
+              <div class="glass__mid">
+                <div class="metric">
+                  <span class="metric__label">Tempo de resposta</span>
+                  <span class="metric__value"><span class="counter" data-to="12">0</span>s</span>
+                </div>
+                <div class="metric">
+                  <span class="metric__label">Leads qualificados</span>
+                  <span class="metric__value">+<span class="counter" data-to="38">0</span>%</span>
+                </div>
+              </div>
+
+              <div class="glass__bar">
+                <div class="bar">
+                  <span class="bar__fill" style="--w:78%"></span>
+                </div>
+                <span class="bar__text">Qualificação automática</span>
+              </div>
+
+              <div class="glass__steps">
+                <div class="step">
+                  <i class="fa-solid fa-inbox"></i>
+                  <span>Captação</span>
+                </div>
+                <div class="step">
+                  <i class="fa-solid fa-filter"></i>
+                  <span>Qualificação</span>
+                </div>
+                <div class="step">
+                  <i class="fa-solid fa-calendar-check"></i>
+                  <span>Agendamento</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="neon-ring"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre / Autoridade -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Sobre a TaskLoom</h2>
+          <p class="section__subtitle">
+            Automação não é ferramenta. É processo. A TaskLoom existe para transformar rotinas manuais em fluxos inteligentes,
+            com IA onde faz sentido — e com padrão onde o negócio precisa de previsibilidade.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <article class="card reveal">
+            <div class="card__icon">
+              <i class="fa-solid fa-compass-drafting"></i>
+            </div>
+            <h3>Arquitetura de fluxo</h3>
+            <p>
+              Mapeamos seu atendimento e operação, identificamos gargalos e desenhamos um fluxo claro:
+              <strong>captação → qualificação → agendamento → follow-up</strong>.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>IA com critério</h3>
+            <p>
+              IA entra para acelerar e aumentar qualidade (triagem, contexto, respostas). O resto é automatização sólida,
+              com regras e integrações. Sem “robô burro”.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Resultado mensurável</h3>
+            <p>
+              Menos perda de lead, mais velocidade e atendimento padronizado. Você ganha tempo operacional e
+              melhora a taxa de conversão.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços / Especialidades -->
+    <section class="section section--alt" id="servicos">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Soluções</h2>
+          <p class="section__subtitle">
+            Implementamos automações completas, prontas para rodar no dia a dia. O foco é clareza, velocidade e escala.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service reveal">
+            <div class="service__top">
+              <div class="service__icon"><i class="fa-solid fa-comments"></i></div>
+              <h3>Chatbot de atendimento</h3>
+            </div>
+            <p>
+              Atendimento 24/7 com qualificação inteligente, respostas padronizadas e captura de informações essenciais
+              para o próximo passo comercial.
+            </p>
+            <ul class="list">
+              <li><i class="fa-solid fa-check"></i> Triagem de interesse e perfil</li>
+              <li><i class="fa-solid fa-check"></i> Perguntas e objeções comuns</li>
+              <li><i class="fa-solid fa-check"></i> Direcionamento para humano quando necessário</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <div class="service__icon"><i class="fa-solid fa-diagram-project"></i></div>
+              <h3>Fluxos de automação</h3>
+            </div>
+            <p>
+              Fluxos que conectam canais (WhatsApp/Instagram/site), organizam o pipeline e garantem que nenhum lead
+              “morra” por falta de processo.
+            </p>
+            <ul class="list">
+              <li><i class="fa-solid fa-check"></i> Captura e enriquecimento do lead</li>
+              <li><i class="fa-solid fa-check"></i> Follow-up automático</li>
+              <li><i class="fa-solid fa-check"></i> Padronização do atendimento</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <div class="service__icon"><i class="fa-solid fa-plug"></i></div>
+              <h3>Integrações</h3>
+            </div>
+            <p>
+              Integramos suas ferramentas atuais (CRM, planilhas, e-mail, formulários) para formar um fluxo único e confiável.
+              Você mantém o que já usa.
+            </p>
+            <ul class="list">
+              <li><i class="fa-solid fa-check"></i> CRM + WhatsApp + planilhas</li>
+              <li><i class="fa-solid fa-check"></i> Formulários e captação</li>
+              <li><i class="fa-solid fa-check"></i> Alertas e rotinas automáticas</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <div class="service__icon"><i class="fa-solid fa-headset"></i></div>
+              <h3>Suporte e evolução</h3>
+            </div>
+            <p>
+              Ajustes mensais e evolução contínua do fluxo, com melhorias baseadas no que acontece no atendimento real.
+            </p>
+            <ul class="list">
+              <li><i class="fa-solid fa-check"></i> Ajustes e otimizações</li>
+              <li><i class="fa-solid fa-check"></i> Novos fluxos (upsell natural)</li>
+              <li><i class="fa-solid fa-check"></i> Revisões de performance</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Benefícios</h2>
+          <p class="section__subtitle">
+            Automação não é “mais um sistema”. É eficiência operacional com qualidade e previsibilidade.
+          </p>
+        </div>
+
+        <div class="benefits__grid">
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-stopwatch"></i></div>
+            <h3>Resposta rápida</h3>
+            <p>Reduz tempo de atendimento e aumenta taxa de contato com lead quente.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Padronização</h3>
+            <p>Menos erro, menos improviso e mais consistência no discurso comercial.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-user-check"></i></div>
+            <h3>Qualificação</h3>
+            <p>Filtra curiosos, organiza prioridades e direciona o vendedor certo para cada lead.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+            <h3>Conversão</h3>
+            <p>Mais visitas agendadas e menos perda por falta de follow-up.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-sitemap"></i></div>
+            <h3>Operação escalável</h3>
+            <p>Você cresce sem aumentar caos operacional. Processo primeiro, equipe depois.</p>
+          </div>
+
+          <div class="benefit reveal">
+            <div class="benefit__icon"><i class="fa-solid fa-lock"></i></div>
+            <h3>Controle</h3>
+            <p>Fluxos claros, rastreáveis e ajustáveis — sem depender de “memória do time”.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prova social -->
+    <section class="section section--alt" id="provas">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Prova Social</h2>
+          <p class="section__subtitle">
+            Depoimentos fictícios realistas (modelo), para estrutura de credibilidade. Substitua pelos seus cases conforme fechar.
+          </p>
+        </div>
+
+        <div class="testimonials__grid">
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-hidden="true">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>
+              “A TaskLoom colocou ordem no nosso WhatsApp. O lead entrou, foi qualificado e já caiu no pipeline com follow-up.
+              Parou de ‘sumir’ por falta de processo.”
+            </blockquote>
+            <figcaption>
+              <strong>Mariana S.</strong> — Gestora de Imobiliária (SP)
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-hidden="true">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>
+              “Não foi só chatbot. Foi um fluxo inteiro. Nosso atendimento ficou padronizado e a equipe focou em fechar visita.”
+            </blockquote>
+            <figcaption>
+              <strong>Rafael T.</strong> — Diretor Comercial (SP)
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-hidden="true">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>
+              “O mais forte foi a clareza: mapeamento, processo e execução. Em poucos dias já estava rodando e ajustando fino.”
+            </blockquote>
+            <figcaption>
+              <strong>Lucas G.</strong> — Sócio (SP)
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processo / Como funciona -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Como funciona</h2>
+          <p class="section__subtitle">
+            Processo simples, rápido e orientado à operação real. Você vê o fluxo antes, aprova, e nós implementamos.
+          </p>
+        </div>
+
+        <div class="process">
+          <div class="timeline reveal">
+            <div class="timeline__line" aria-hidden="true"></div>
+
+            <div class="titem">
+              <div class="titem__dot"></div>
+              <div class="titem__body">
+                <h3><span>01.</span> Diagnóstico</h3>
+                <p>Entendemos seu funil, canais e gargalos. Definimos o objetivo do fluxo (agendar, qualificar, follow-up).</p>
+              </div>
+              <i class="titem__icon fa-solid fa-stethoscope"></i>
+            </div>
+
+            <div class="titem">
+              <div class="titem__dot"></div>
+              <div class="titem__body">
+                <h3><span>02.</span> Desenho do fluxo</h3>
+                <p>Entregamos um diagrama claro. Sem mistério: etapas, regras, mensagens e integrações.</p>
+              </div>
+              <i class="titem__icon fa-solid fa-diagram-project"></i>
+            </div>
+
+            <div class="titem">
+              <div class="titem__dot"></div>
+              <div class="titem__body">
+                <h3><span>03.</span> Implementação</h3>
+                <p>Construção do chatbot + automações + integrações. Padrão e consistência antes de “mais features”.</p>
+              </div>
+              <i class="titem__icon fa-solid fa-gears"></i>
+            </div>
+
+            <div class="titem">
+              <div class="titem__dot"></div>
+              <div class="titem__body">
+                <h3><span>04.</span> Testes e ajuste</h3>
+                <p>Testes reais com cenários (lead quente, frio, sem perfil). Ajustes rápidos para o mundo real.</p>
+              </div>
+              <i class="titem__icon fa-solid fa-vial"></i>
+            </div>
+
+            <div class="titem">
+              <div class="titem__dot"></div>
+              <div class="titem__body">
+                <h3><span>05.</span> Go-live</h3>
+                <p>Entrega + orientação rápida de uso. A operação começa a rodar com processo e previsibilidade.</p>
+              </div>
+              <i class="titem__icon fa-solid fa-rocket"></i>
+            </div>
+          </div>
+
+          <aside class="process__side reveal">
+            <div class="sidecard">
+              <h3>Automação Essencial</h3>
+              <p class="sidecard__muted">Implementação em 7–10 dias</p>
+              <div class="sidecard__price">
+                <span class="tag">Setup</span>
+                <strong>R$ 2.500–3.500</strong>
+              </div>
+              <div class="sidecard__price">
+                <span class="tag tag--ghost">Opcional</span>
+                <strong>R$ 497–697/mês</strong>
+              </div>
+              <ul class="list list--compact">
+                <li><i class="fa-solid fa-check"></i> 1 fluxo principal</li>
+                <li><i class="fa-solid fa-check"></i> Chatbot + qualificação</li>
+                <li><i class="fa-solid fa-check"></i> Integração básica</li>
+                <li><i class="fa-solid fa-check"></i> Testes + ajustes</li>
+              </ul>
+              <a class="btn btn--primary btn--full" href="#cta">Agendar diagnóstico</a>
+              <p class="sidecard__note">Sem compromisso. Você sai com clareza do seu fluxo.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="cta" id="cta">
+      <div class="container cta__inner reveal">
+        <div class="cta__glow" aria-hidden="true"></div>
+
+        <div class="cta__copy">
+          <h2>Seu atendimento pode rodar com processo.</h2>
+          <p>
+            Se o seu time está respondendo lead no improviso, você está pagando caro em perda de conversão.
+            Agende um diagnóstico e veja o fluxo desenhado para sua operação.
+          </p>
+
+          <div class="cta__actions">
+            <a class="btn btn--primary" href="https://wa.me/5581982075460" id="btnWhats">
+              Falar no WhatsApp <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a class="btn btn--ghost" href="#" id="btnCalendar">
+              Agendar no calendário <i class="fa-regular fa-calendar"></i>
+            </a>
+          </div>
+
+          <div class="cta__mini">
+            <span><i class="fa-solid fa-lock"></i> Sem spam</span>
+            <span><i class="fa-solid fa-clock"></i> 15–20 min</span>
+            <span><i class="fa-solid fa-check"></i> Diagnóstico objetivo</span>
+          </div>
+        </div>
+
+        <div class="cta__card">
+          <div class="mini-form">
+            <div class="mini-form__head">
+              <strong>Diagnóstico rápido</strong>
+              <span class="pill pill--small"><i class="fa-solid fa-sparkles"></i> Priority</span>
+            </div>
+
+            <form id="leadForm" class="form">
+              <label class="field">
+                <span>Nome</span>
+                <input type="text" name="nome" placeholder="Seu nome" required />
+              </label>
+
+              <label class="field">
+                <span>Empresa</span>
+                <input type="text" name="empresa" placeholder="Imobiliária / Empresa" required />
+              </label>
+
+              <label class="field">
+                <span>WhatsApp</span>
+                <input type="tel" name="whats" placeholder="(81) 98207-5460" required />
+              </label>
+
+              <label class="field">
+                <span>Objetivo</span>
+                <select name="objetivo" required>
+                  <option value="" selected disabled>Selecione</option>
+                  <option>Captar mais leads</option>
+                  <option>Qualificar melhor</option>
+                  <option>Agendar visitas</option>
+                  <option>Organizar follow-up</option>
+                </select>
+              </label>
+
+              <button class="btn btn--primary btn--full" type="submit">
+                Enviar <i class="fa-solid fa-arrow-right"></i>
+              </button>
+
+              <p class="form__note">
+                Ao enviar, você receberá uma mensagem automática para confirmar o diagnóstico.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true"><span class="brand__dot"></span></span>
+          <span class="brand__name">TaskLoom</span>
+        </div>
+        <p>
+          Automação com IA, fluxos inteligentes e chatbots para operações comerciais e imobiliárias.
+          Processo primeiro. Tecnologia aplicada.
+        </p>
+
+        <div class="social">
+          <a class="social__btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a class="social__btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a class="social__btn" href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Mapa</h4>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Soluções</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#processo">Como funciona</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5581982075460" id="footerWhats"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="mailto:contato@taskloom.ai"><i class="fa-regular fa-envelope"></i> rogergama</a>
+        <span class="muted"><i class="fa-solid fa-location-dot"></i> São Paulo — SP</span>
+      </div>
+
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <span class="muted">© <span id="year"></span> TaskLoom. Todos os direitos reservados.</span>
+        <span class="muted">Conteúdo demonstrativo e depoimentos fictícios para layout.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
